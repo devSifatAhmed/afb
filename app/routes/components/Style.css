@@ -1,0 +1,12 @@
+.custom_button{
+    border: none;
+    padding: 6px 12px;
+    border-radius: 7px;
+    transition: background 0.2s ease-in-out;
+    cursor: pointer;
+    color: #444;
+    margin-right: 4px;
+}
+.custom_button:not(.custom_button:hover, .custom_button.active){
+    background: transparent;
+}
